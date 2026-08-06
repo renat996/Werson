@@ -33,17 +33,17 @@ export function ProductDetailPage() {
         ← Назад к списку
       </button>
 
-      <div className="product-detail">
+    <div className="product-detail">
         <img
           src={product.image}
-          alt={product.title}
+          alt={product.name}
           className="product-detail__image"
         />
         <div className="product-detail__info">
-          <h1 className="product-detail__title">{product.title}</h1>
+          <h1 className="product-detail__title">{product.name}</h1>
           <p className="product-detail__price">{product.price} ₽</p>
           {product.category && (
-            <p className="product-detail__category">Категория: {product.category}</p>
+            <p className="product-detail__category">Категория: {product.category.name}</p>
           )}
           <p className="product-detail__description">{product.description}</p>
         </div>
@@ -51,3 +51,4 @@ export function ProductDetailPage() {
     </div>
   );
 }
+  

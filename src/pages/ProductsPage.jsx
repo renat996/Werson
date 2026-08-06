@@ -18,8 +18,8 @@ export function ProductsPage() {
       <h1 className="products-page__title">Товары</h1>
       <div className="products-grid">
         {products.map((product) => (
-          <ProductCard key={product.id} product={product} />
-        ))}
+           <ProductCard key={product._id} product={product} />
+           ))}
       </div>
     </div>
   );
